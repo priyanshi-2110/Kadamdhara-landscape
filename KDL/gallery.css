@@ -1,0 +1,109 @@
+/* ===== Gallery Section ===== */
+
+.hidden {
+  display: none;
+}
+
+
+.gallery-section {
+  padding: 40px 20px;
+  background: #f9f9f9;
+}
+
+.gallery-section h2 {
+  text-align: center;
+  color: green;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Filter Buttons */
+.gallery-filter {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.gallery-filter a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #5b2a86;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.gallery-filter a:hover,
+.gallery-filter a.active {
+  background-color: #7b3fa4;
+  transform: scale(1.05);
+}
+
+/* Image Grid */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-box {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.image-box img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Footer Styling */
+footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 15px 0;
+}
+
+.footer-tagline {
+  font-size: 14px;
+  color: #ccc;
+}
+
+
+#progress-container {
+  width: 100%;
+  height: 5px;
+  background: #f3f3f3;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+#progress-bar {
+  height: 5px;
+  background: green;
+  width: 0%;
+}
